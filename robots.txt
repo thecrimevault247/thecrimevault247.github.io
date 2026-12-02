@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://nguyenquan110996-coder.github.io/the-crime-vault-247/sitemap.xml
+Sitemap: https://thecrimevault247.github.io/sitemap.xml
